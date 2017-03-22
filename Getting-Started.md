@@ -12,5 +12,7 @@ Conda is an open source package management system and environment management sys
 
 # NumPy and SciPy Libraries
 NumPy is a fundamental package for scientific computing with python. It contains useful linear algebra and random number capabilities. SciPy is another open source Python library used for scientific computing. Both [NumPy](http://www.numpy.org/) and [SciPy](https://www.scipy.org/docs.html) can be installed [here](https://www.scipy.org/scipylib/download.html).
+
 # SciKit-Learn
+SciKit-learn is a simple and efficient tool for data mining and data analysis in Python. It is accessible and built on top of NumPy and SciPy. It is open source and commercially usable. [SciKit-learn](http://scikit-learn.org/stable/) can be downloaded by following instructions [here](http://scikit-learn.org/stable/install.html)
 
