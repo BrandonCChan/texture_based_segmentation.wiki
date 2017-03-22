@@ -2,6 +2,8 @@
 
 Slicer3D 
 
+http://download.slicer.org/
+
 
 # Python
 
