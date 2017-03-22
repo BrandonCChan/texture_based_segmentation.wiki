@@ -8,6 +8,9 @@ A list of tutorials for getting started with Slicer3D can be found [here](https:
 Python is a friendly and easy to learn language with a wide variety of applications. It is open source, making it freely usable and distributable. [Python](https://www.python.org/) 2.7.13 will be required and can be downloaded [here](https://www.python.org/downloads/). IDLE is Python's Integrated DeveLopment Environment and will be downloaded along with Python.
 
 # Conda
+Conda is an open source package management system and environment management system for installing multiple versions of software packages and their dependencies. [Conda](https://conda.io/docs/index.html) can be downloaded [here](https://conda.io/docs/install/quick.html). Simply choose which OS you are working on and select the Miniconda install that is appropriate for you.
 
+# NumPy and SciPy Libraries
+NumPy is a fundamental package for scientific computing with python. It contains useful linear algebra and random number capabilities. SciPy is another open source Python library used for scientific computing. Both [NumPy](http://www.numpy.org/) and [SciPy](https://www.scipy.org/docs.html) can be installed [here](https://www.scipy.org/scipylib/download.html).
 # SciKit-Learn
 
