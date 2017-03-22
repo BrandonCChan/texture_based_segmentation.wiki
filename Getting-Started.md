@@ -1,7 +1,12 @@
-# Installing Slicer3D
+# Slicer3D
 
-# Installing Python
+Slicer3D 
 
 
-# Installing Conda
+# Python
+
+
+# Conda
+
+# SciKit-Learn
 
