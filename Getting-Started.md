@@ -5,7 +5,7 @@ Slicer3D is a software platform for analysis and visualization of medical images
 A list of tutorials for getting started with Slicer3D can be found [here](https://www.slicer.org/wiki/Documentation/4.6/Training#Slicer_Welcome_Tutorial).
 
 # Python
-Python is a friendly and easy to learn language with a wide variety of applications. It is open source, making it freely usable and distributable. Python 2.7.13 will be required and can be downloaded [here](https://www.python.org/downloads/).
+Python is a friendly and easy to learn language with a wide variety of applications. It is open source, making it freely usable and distributable. [Python](https://www.python.org/) 2.7.13 will be required and can be downloaded [here](https://www.python.org/downloads/). IDLE is Python's Integrated DeveLopment Environment and will be downloaded along with Python.
 
 # Conda
 
